@@ -11,7 +11,7 @@
 四个词不在一条阶梯上：智能问度量，人类智能问常模，人工智能问造物判据，通用人工智能问参照系。
 
 1. **类型论**：四个词是四种概念类型——能力概念（智能）、样本概念（人类智能）、造物概念（人工智能）、参照系概念（通用人工智能）。每类“定义完成”的形态不同；流行的“专用—通用—超级”阶梯是把四类概念串在一条线上的叙事装置。
-2. **分层论**：每个概念内部分本体层（它是什么）、认识层（什么证据支持某系统具有它）、方法层（用什么程序检测）。定义之争的慢性病是三种非法滑动：操作主义（测量冒充定义）、部分谬误（机制冒充能力定位）、判据升格（造物判据冒充概念内容）。
+2. **分层论**：每个概念内部分本体层（它是什么）、认识层（什么证据支持某系统具有它）、方法层（用什么程序检测）。定义之争长期难解，一个共同的结构性来源是三种非法滑动：操作主义（测量冒充定义）、部分谬误（机制冒充能力定位）、判据升格（造物判据冒充概念内容）。
 3. **转译协议**：工程观察（电路、特征、梯度、基准得分）到概念命题的转译表，每行附生效条件；附四种非法转译目录（定位式、整体错置式、升格式、普遍化式）。
 
 ## 编译
@@ -32,7 +32,7 @@ tectonic paper_en.tex   # 英文版
 
 ## 引用
 
-余玉桂（2026）。《四个概念，四种类型：智能、人类智能、人工智能、通用人工智能的层次、边界与转译协议》。v1.0.3。doi:[10.5281/zenodo.24096361](https://doi.org/10.5281/zenodo.24096361)（概念 DOI，解析到最新版本）· [GitHub](https://github.com/yuyuguilab/four-concepts)
+余玉桂（2026）。《四个概念，四种类型：智能、人类智能、人工智能、通用人工智能的层次、边界与转译协议》。v1.1.0。doi:[10.5281/zenodo.24096361](https://doi.org/10.5281/zenodo.24096361)（概念 DOI，解析到最新版本）· [GitHub](https://github.com/yuyuguilab/four-concepts)
 
 ```bibtex
 @article{yu2026concepts,
@@ -40,7 +40,7 @@ tectonic paper_en.tex   # 英文版
   title   = {Four Concepts, Four Types: Levels, Boundaries, and a Translation Protocol for Intelligence, Human Intelligence, Artificial Intelligence, and AGI},
   journal = {Zenodo},
   year    = {2026},
-  version = {v1.0.3},
+  version = {v1.1.0},
   doi     = {10.5281/zenodo.24096361},
   url     = {https://doi.org/10.5281/zenodo.24096361}
 }
