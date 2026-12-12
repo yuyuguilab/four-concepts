@@ -11,7 +11,7 @@ Fourth paper of the [human-referential fitting theory](https://github.com/yuyugu
 The four terms do not sit on one ladder: intelligence asks for measurement; human intelligence asks for norms; artificial intelligence asks for artifact criteria; AGI asks for a reference frame.
 
 1. **Typology**: the four terms are four concept types — a capacity concept (intelligence), a sample concept (human intelligence), an artifact concept (artificial intelligence), and a reference-frame concept (AGI). Each type has a different form of "completed definition"; the popular "narrow–general–super" ladder is a narrative device that strings four concept types on a single line.
-2. **Layered structure**: within each concept, distinguish the ontological layer (what it is), the epistemic layer (what evidence supports attributing it), and the methodological layer (what procedure detects it). The chronic root of definitional disputes is three illicit slides: operationalism (measurement passing as definition), the mereological fallacy (mechanism passing as the location of a capacity), and criterion promotion (artifact criteria passing as conceptual content).
+2. **Layered structure**: within each concept, distinguish the ontological layer (what it is), the epistemic layer (what evidence supports attributing it), and the methodological layer (what procedure detects it). A shared structural source of the chronic difficulty of definitional disputes is three illicit slides: operationalism (measurement passing as definition), the mereological fallacy (mechanism passing as the location of a capacity), and criterion promotion (artifact criteria passing as conceptual content).
 3. **Translation protocol**: a table mapping engineering observations (circuits, features, gradients, benchmark scores) to the conceptual claims they license, each row with conditions of validity; plus a catalogue of four illicit forms (locational, part-whole misattribution, promotion, universalization).
 
 ## Build
@@ -32,7 +32,7 @@ Requires [tectonic](https://tectonic-typesetting.dev/). The first run downloads 
 
 ## Cite
 
-Yugui Yu (2026). *Four Concepts, Four Types: Levels, Boundaries, and a Translation Protocol for Intelligence, Human Intelligence, Artificial Intelligence, and AGI*. v1.0.3. doi:[10.5281/zenodo.24096361](https://doi.org/10.5281/zenodo.24096361) (concept DOI; resolves to the latest version) · [GitHub](https://github.com/yuyuguilab/four-concepts)
+Yugui Yu (2026). *Four Concepts, Four Types: Levels, Boundaries, and a Translation Protocol for Intelligence, Human Intelligence, Artificial Intelligence, and AGI*. v1.1.0. doi:[10.5281/zenodo.24096361](https://doi.org/10.5281/zenodo.24096361) (concept DOI; resolves to the latest version) · [GitHub](https://github.com/yuyuguilab/four-concepts)
 
 ```bibtex
 @article{yu2026concepts,
@@ -40,7 +40,7 @@ Yugui Yu (2026). *Four Concepts, Four Types: Levels, Boundaries, and a Translati
   title   = {Four Concepts, Four Types: Levels, Boundaries, and a Translation Protocol for Intelligence, Human Intelligence, Artificial Intelligence, and AGI},
   journal = {Zenodo},
   year    = {2026},
-  version = {v1.0.3},
+  version = {v1.1.0},
   doi     = {10.5281/zenodo.24096361},
   url     = {https://doi.org/10.5281/zenodo.24096361}
 }
