@@ -40,7 +40,7 @@ Yugui Yu (2026). *Four Concepts, Four Types: Levels, Boundaries, and a Translati
   title   = {Four Concepts, Four Types: Levels, Boundaries, and a Translation Protocol for Intelligence, Human Intelligence, Artificial Intelligence, and AGI},
   journal = {Zenodo},
   year    = {2026},
-  version = {v1.1.0},
+  version = {v1.1.1},
   doi     = {10.5281/zenodo.24096361},
   url     = {https://doi.org/10.5281/zenodo.24096361}
 }
